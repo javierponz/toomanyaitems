@@ -7,7 +7,7 @@ a clean canvas and nine empty slots, one per job you actually do. Fill them,
 share the result, get on with your work.
 
 Live: **[toomanyaitems.technoir.cloud](https://toomanyaitems.technoir.cloud)** ·
-mirror: [ponzgpt.github.io/toomanyaitems](https://ponzgpt.github.io/toomanyaitems/)
+mirror: [javierponz.github.io/toomanyaitems](https://javierponz.github.io/toomanyaitems/)
 
 Named after [TooManyItems](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1272953), the Minecraft mod that
 gave you a panel containing every item in the game. That mod is the thesis:

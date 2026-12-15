@@ -1,7 +1,7 @@
 # Deployment
 
 - **Production:** https://toomanyaitems.technoir.cloud: Hostinger VPS (`ssh hoid`), Swarm service `toomanyaitems` on `dokploy-network`, Traefik route `/etc/dokploy/traefik/dynamic/toomanyaitems.yml`, Let's Encrypt.
-- **Mirror:** https://ponzgpt.github.io/toomanyaitems/, rebuilt on every push to `main` by `.github/workflows/pages.yml` (subpath build).
+- **Mirror:** https://javierponz.github.io/toomanyaitems/, rebuilt on every push to `main` by `.github/workflows/pages.yml` (subpath build).
 
 ## Deploy
 

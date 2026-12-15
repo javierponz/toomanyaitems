@@ -150,11 +150,11 @@ export default function App() {
             : `${TOOLS.length - filled} tools you have not committed to.`}
           <br />
           Catalogue is opinionated and open —{' '}
-          <a href="https://github.com/ponzgpt/toomanyaitems">suggest a tool</a>.
+          <a href="https://github.com/javierponz/toomanyaitems">suggest a tool</a>.
           <br />
           <span className="disclaimer">
             Not affiliated with or endorsed by any tool shown here. Marks belong to their owners —{' '}
-            <a href="https://github.com/ponzgpt/toomanyaitems/blob/main/LOGOS.md">sourcing</a>.
+            <a href="https://github.com/javierponz/toomanyaitems/blob/main/LOGOS.md">sourcing</a>.
           </span>
         </p>
       </main>
